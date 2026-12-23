@@ -23,52 +23,52 @@
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-- 🎓 Undergraduate student in **Artificial Intelligence** at **Federal University of Pernambuco (CIn-UFPE)**
-- 🔬 **AI Researcher** at **SEFAZ-PE**, working on fiscal dataset curation, product classification dictionaries, and web interfaces with **Explainable AI (XAI)** visualizations.
-- 💻 **Software Developer** at **Programa SuperTalentos (CIn-UFPE)**, where I independently built and deployed an end-to-end admissions platform ([supertalentos.appcetech.com](https://supertalentos.appcetech.com)) using **React, TypeScript, FastAPI, MongoDB, and Keycloak**.
-- 👁️ **Computer Vision Developer** at **LIGIA** (Academic League of Artificial Intelligence at UFPE), developing and validating Deep Learning models for radiological image analysis.
-
----
-
-### 🛠️ Tech Stack
-
-#### 🧠 Artificial Intelligence, GenAI & Data Science
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-</p>
-
-#### 💻 Software Engineering, Backend & Tools
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white" alt="Keycloak" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
+- Undergraduate student in **Artificial Intelligence** at **Federal University of Pernambuco (CIn-UFPE)**
+- **AI Researcher** at **SEFAZ-PE**, working on fiscal dataset curation, product classification dictionaries, and web interfaces with **Explainable AI (XAI)** visualizations.
+- **Software Developer** at **Programa SuperTalentos (CIn-UFPE)**, where I independently built and deployed an end-to-end admissions platform ([supertalentos.appcetech.com](https://supertalentos.appcetech.com)) using **React, TypeScript, FastAPI, MongoDB, and Keycloak**.
+- **Computer Vision Developer** at **LIGIA** (Academic League of Artificial Intelligence at UFPE), developing and validating Deep Learning models for radiological image analysis.
 
 ---
 
-### 📊 GitHub Stats
+### Tech Stack
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-1f2328?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-1f2328?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/SQL-1f2328?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
+
+**AI & Data**
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-1f2328?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-1f2328?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Hugging_Face-1f2328?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/scikit--learn-1f2328?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenCV-1f2328?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Pandas-1f2328?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-1f2328?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+</p>
+
+**Web & Infra**
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-1f2328?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-1f2328?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-1f2328?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/MongoDB-1f2328?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Supabase-1f2328?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Keycloak-1f2328?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak" />
+</p>
+
+
+---
+
+### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arthlz&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arthlz&theme=transparent&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
